@@ -1,0 +1,4 @@
+com/example/player/service/PlayerJpaService.class
+com/example/player/repository/PlayerJpaRepository.class
+com/example/player/repository/PlayerRepository.class
+com/example/player/controller/PlayerController.class
